@@ -40,3 +40,5 @@ footer {
 
 footer a { color: #8a4b14; }
 footer a:hover { color: #3b2a1a; }
+
+footer span { margin: 0 0.5rem; color: #b89a78; }
